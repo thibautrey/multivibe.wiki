@@ -1,0 +1,1 @@
+[Documentation home](https://github.com/thibautrey/multivibe/wiki/Home) · [Source code](https://github.com/thibautrey/multivibe) · [Releases](https://github.com/thibautrey/multivibe/releases) · [Apache 2.0 license](https://github.com/thibautrey/multivibe/blob/main/LICENSE)

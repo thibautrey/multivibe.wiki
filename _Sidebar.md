@@ -1,0 +1,17 @@
+**[MultiVibe documentation](https://github.com/thibautrey/multivibe/wiki/Home)**
+
+- [Overview](https://github.com/thibautrey/multivibe/wiki/Overview)
+- [Download MultiVibe Host](https://github.com/thibautrey/multivibe/wiki/Download-MultiVibe-Host)
+- [Quick start](https://github.com/thibautrey/multivibe/wiki/Quick-start)
+- [Dashboard](https://github.com/thibautrey/multivibe/wiki/Dashboard)
+- [Providers and onboarding](https://github.com/thibautrey/multivibe/wiki/Providers-and-onboarding)
+- [API reference](https://github.com/thibautrey/multivibe/wiki/API-reference)
+- [Routing and aliases](https://github.com/thibautrey/multivibe/wiki/Routing-and-aliases)
+- [Tracing and projects](https://github.com/thibautrey/multivibe/wiki/Tracing-and-projects)
+- [Persistence and local models](https://github.com/thibautrey/multivibe/wiki/Persistence-and-local-models)
+- [Plugins overview](https://github.com/thibautrey/multivibe/wiki/Plugins-overview)
+- [Configuration](https://github.com/thibautrey/multivibe/wiki/Configuration)
+- [Local development](https://github.com/thibautrey/multivibe/wiki/Local-development)
+- [Guides and architecture](https://github.com/thibautrey/multivibe/wiki/Home#guides-and-architecture)
+- [Historical reports](https://github.com/thibautrey/multivibe/wiki/Historical-reports)
+- [Source repository](https://github.com/thibautrey/multivibe)
